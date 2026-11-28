@@ -1,0 +1,7 @@
+.venv/
+tools/
+__pycache__/
+*.py[cod]
+participants/
+results.json
+*.npz

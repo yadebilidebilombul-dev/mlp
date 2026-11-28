@@ -1,0 +1,46 @@
+"""MuJoCo Humanoid 120s Running Competition Environment Package."""
+
+from .env import DEFAULT_XML_PATH, HumanoidCompetitionEnv
+from .standard import (
+    ACT_DIM,
+    ACT_DTYPE,
+    ACTION_HIGH,
+    ACTION_LOW,
+    ACTUATOR_JOINTS,
+    ALLOWED_FLOOR_GEOMS,
+    CONTROL_DT,
+    FRAME_SKIP,
+    MAX_DURATION_SEC,
+    MAX_STEPS,
+    OBS_DIM,
+    OBS_DTYPE,
+    OBS_SLICES,
+    SIM_TIMESTEP,
+    STANDARD_VERSION,
+    EpisodeResult,
+    Policy,
+    validate_action,
+)
+
+__all__ = [
+    "ACT_DIM",
+    "ACT_DTYPE",
+    "ACTION_HIGH",
+    "ACTION_LOW",
+    "ACTUATOR_JOINTS",
+    "ALLOWED_FLOOR_GEOMS",
+    "CONTROL_DT",
+    "DEFAULT_XML_PATH",
+    "EpisodeResult",
+    "FRAME_SKIP",
+    "HumanoidCompetitionEnv",
+    "MAX_DURATION_SEC",
+    "MAX_STEPS",
+    "OBS_DIM",
+    "OBS_DTYPE",
+    "OBS_SLICES",
+    "Policy",
+    "SIM_TIMESTEP",
+    "STANDARD_VERSION",
+    "validate_action",
+]
